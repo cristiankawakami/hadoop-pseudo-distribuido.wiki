@@ -55,3 +55,16 @@
 * ssh-keygen -t rsa -P '' -f ~/.ssh/id_rsa
 * cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 * chmod 0600 ~/.ssh/authorized_keys
+* cd /usr/local/hadoop/
+* bin/hdfs namenode -format
+* sbin/start-dfs.sh
+* Acessar o namenode pelo endereço http://localhost:9870/
+* bin/hdfs dfs -mkdir /user
+* bin/hdfs dfs -mkdir /user/<username> (mesmo nome do usuário do servidor)
+* bin/hdfs dfs -mkdir input
+* bin/hdfs dfs -put etc/hadoop/*.xml input
+* bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-3.2.2.jar grep input output 'dfs[a-z.]+'
+* bin/hdfs dfs -get output output
+* bin/hdfs dfs -cat output/*
+* sbin/start-yarn.sh
+* Acessar o Resource Manager pelo endereço http://localhost:9870/
