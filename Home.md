@@ -67,4 +67,4 @@
 * bin/hdfs dfs -get output output
 * bin/hdfs dfs -cat output/*
 * sbin/start-yarn.sh
-* Acessar o Resource Manager pelo endereço http://localhost:8080/
+* Acessar o Resource Manager pelo endereço http://localhost:8088/
