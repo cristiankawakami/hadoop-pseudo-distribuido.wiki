@@ -32,3 +32,6 @@ Realiza a redução das palavras (hadoop(1), research(1), analyst(1), data(1), s
 
 Envia os dados reduzidos para o diretório output1, com o resultado particionado em dois arquivos
 * >  counts.saveAsTextFile("hdfs://localhost:9000/user/chrys/example/output1");
+
+Criar coleção dias da semana
+* > val PCRDD = spark.sparkContext.parallelize(Array("Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"),2);
