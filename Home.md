@@ -63,8 +63,8 @@
 * bin/hdfs dfs -mkdir /user/<username> (mesmo nome do usuário do servidor)
 * bin/hdfs dfs -mkdir input
 * bin/hdfs dfs -put etc/hadoop/*.xml input
+* sbin/start-yarn.sh
 * bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-3.2.2.jar grep input output 'dfs[a-z.]+'
 * bin/hdfs dfs -get output output
 * bin/hdfs dfs -cat output/*
-* sbin/start-yarn.sh
 * Acessar o Resource Manager pelo endereço http://localhost:8088/
